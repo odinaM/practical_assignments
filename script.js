@@ -97,7 +97,21 @@ const works = [
     desc: "Canvas — это HTML5 элемент веб-страницы, который позволяет рисовать двухмерную и трехмерную графику",
     icon: "",
     url: "canvas/canvas.html",
-  }
+  },
+  {
+    id: 15,
+    title: "Практическая работа №4: Drag and Drop",
+    desc: "Практическая проверка полученных знаний по Drag and Drop",
+    icon: "",
+    url: "drag_and_drop/drag_and_drop-pr.html",
+  },
+  {
+    id: 15,
+    title: "Практическая работа №5: Canvas",
+    desc: "Практическая проверка полученных знаний по Canvas",
+    icon: "",
+    url: "canvas/canvas_practica.html",
+  },
 ];
 
 // Хранилище оценок (в памяти браузера)
